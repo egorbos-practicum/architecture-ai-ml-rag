@@ -1,0 +1,1 @@
+Описание в [project_tempalet.md](./project_template.md)
