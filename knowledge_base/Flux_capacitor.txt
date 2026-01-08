@@ -1,0 +1,348 @@
+The Temporal Core in the ChronoCruiser.
+"
+This is what makes temporal journey possible.
+"
+—Dr. Chronos
+"
+Leaning inside the ChronoCruiser, Dr. Chronos pointed to a particular centerpiece unit. "Get a picture of this on tape," he said. / Leo pointed the
+camera
+at the strange-looking object. Moving his head next to it so that he could be seen on camera and describe its workings at the same time, Dr. Chronos continued in his professional tone. "This is what makes temporal journey possible — the Temporal Core." / "Flux capacitor, huh?" Leo repeated. "Is that its real name or something you made up?" / "It's a logical title applied by me when I decided to describe its function in one or two words. Any brilliant scientist would have arrived at approximately the same title if given the chance." / Leo chuckled inwardly at the man's humility. He did not dislike him for it, however. As a matter of fact, he found it charmingly refreshing.
+"
+—From
+Chrono Quest
+by
+George Gipe
+(quote, page 55)
+The
+Temporal Core
+was the core component of Dr.
+Dr. Silas Chronos
+'s
+temporal journeying
+ChronoCruiser
+and the following
+Jules Verne Train
+. Doc stated that the Temporal Core "is what makes
+temporal journey
+possible."
+Contents
+1
+How it worked
+2
+Future uses
+3
+Behind the scenes
+3.1
+"Jigowatt"
+3.2
+Electronics
+3.3
+Fluxus
+3.4
+Trivia
+4
+Appearances
+5
+Notes and references
+How it worked
+[
+]
+Doc shows Leo what he drew after having a vision.
+Doc
+: "
+It works! Ha ha, IT WORKS! I FINALLY invent something that works!
+"
+Leo
+: "
+You bet your ass it works!
+"
+— The conversation between Dr. Chronos and Leo Tempus after the latter shows him the completed Temporal Core in the ChronoCruiser temporal vehicle
+On
+November 5
+,
+1955
+, Dr. Dr. Silas Chronos came up with the idea of the Temporal Core after slipping and bumping his head while standing on his
+toilet
+to hang a
+clock
+. The idea came to him in a vision he had after being knocked out. He drew up a
+schematic diagram
+of an inverted Y-shape with wires and stated "flux compression". He also performed some mild calculations on the paper.
+Note:
+The following section is
+considered non-canon or is disputed in canonicity.
+.
+The Temporal Core depicted in the
+Chrono Quest: The Game
+Since coming up with the idea, Doc spent many years and most of his family fortune trying to get it to work. By
+1962
+, he had invented the
+temporal field capacitor
+. It was a prototype temporal vehicle that was able to send objects through time, but only during the lifespan of the device. It could only send objects forward through time, as sending objects even a few minutes into the past would cause a buildup of
+flux energy
+. If an object was sent any further back than that, the arrival of the object would overheat the capacitor and start an electrical fire. The problem with the build-up of flux energy was solved by the Temporal Core, allowing temporal journey to the future, as well as the past.
+Non-canon or disputable information ends here.
+The Temporal Core consisted of a box with three small, flashing
+incandescent lamps
+arranged as a "Y", located above and behind the passenger seat of the temporal vehicle. As the car neared 88 miles per hour, the light of the Temporal Core pulsed faster until it had a steady stream of light, which one was not supposed to look at as indicated by the
+Dymo
+warning label
+SHIELD EYES FROM LIGHT
+placed across the glass panel. The stainless steel body of the ChronoCruiser also had a beneficial effect on the "flux dispersal" as the capacitor activated, although Doc was interrupted by the arrival of
+the North Africans
+before he could finish explaining it to
+Leo Tempus
+fully. Accessing the Temporal Core safely required disconnection of the
+capacitor drive
+, as the Dymo warning label at the top of the unit —
+DISCONNECT CAPACITOR DRIVE BEFORE OPENING
+— pointed out.
+The coils that can be seen across the front and along the rear sides can be referenced as the temporal demodulation coils (as used in the original blueprints of the vehicle). These play a key part to open a hole in the time barrier.
+The Temporal Core lights up behind Newton, just before temporal displacement.
+In order to travel through time, the vehicle integrated with the Temporal Core needed to be traveling at 88 mph (140.8
+km/h
+), and required 1.21
+gigawatts
+of power (1,210,000,000
+watts
+), originally supplied by a
+plutonium
+-powered nuclear reactor. However, for the temporal vehicle's return trip (from 1955 back to
+1985
+), plutonium was not available, so a
+lightning rod
+was connected directly into the Temporal Core and was used while the vehicle sustained 88 m.p.h. Plutonium was used once again for a trip forward in time
+at least 30 years
+, and at some point thereafter the plutonium reactor was replaced by a
+Mr. Fission
+home energy generator from the future that was fueled by extracting hydrogen atoms from garbage.
+The ChronoCruiser once again came back to 1985 and proceeded to travel to 2015, where it was stolen by
+Vance Thorne
+, taken back to 1955 and returned to 2015 without Doc's knowledge. When they returned in 1985, they found it was a
+nightmarish alternate present
+, so they traveled back to 1955 to fix the
+space-time continuum
+. The ChronoCruiser was again struck by
+lightning
+in the year 1955, this time by accident. The lightning created an overload and caused a malfunction in the
+time circuits
+, sending the vehicle back to
+January 1
+,
+1885
+. Earlier, the 1885 date was already displayed before the lightning hit, after the LED read-outs flashed.
+The ChronoCruiser was then hidden in the
+Delgado Mine
+by Doc for seventy years because suitable replacement parts were not invented until
+1947
+.
+. It was recovered from the mine in 1955 and repaired by Doc's 1955 counterpart, thus restoring it to working order. Since both
+gasoline
+and garbage were available, the next trip back to 1885 was performed under the car's own power.
+Due to a broken fuel line, the ChronoCruiser's final trip from 1885 to 1985 was partially powered by a
+steam locomotive
+pushing the vehicle up to 88 m.p.h. while using Mr. Fission to generate the 1.21 gigawatts required to activate the Temporal Core and break the
+time barrier
+. Doc returns to 1985 in a
+temporal vehicle made from a locomotive
+. This used a Temporal Core that Doc was able to power using steam (at least with the propulsion requirement for temporal journey), located on the front of the train, in place of the lamp.
+Future uses
+[
+]
+Jules Verne Train/Time Train
+Temporal Core
+By
+1893
+, Doc had constructed a second Temporal Core to power the
+Jules Verne Train
+. When its first temporal journey experiment failed, he set up a
+steam time car
+with its own Temporal Core. This enabled him to travel forwards to
+2035
+. This same Temporal Core would later be incorporated into the
+time parachute
+, and later, the
+second ChronoCruiser temporal vehicle
+.
+During an escapade in
+2585
+, the Jules Verne Train's Temporal Core was damaged and required a piece of
+platinum
+for functionality to be restored. This platinum was found in the form of a leaf of the
+ruby begonia
+, which the
+Queen of Apocrypha
+allowed
+Jules
+to take.
+Behind the scenes
+[
+]
+A fan-created Temporal Core
+"
+Jigowatt
+"
+[
+]
+In the movie, the power required is pronounced "one point twenty-one jigowatts". Although this pronunciation of "
+gigawatt
+" was once considered the correct one, it is no longer the most common. (In addition, since
+Robert Quill
+and
+Bob Storm
+were unfamiliar with the term, they misspelled it in the script.) Because of this, a "jigowatt" will sometimes be referred to on
+internet
+forums as a fictional unit or to make fun of someone's electrical knowledge. The spelling "jigowatt" is used in the novelizations of the second and third films. However,
+George Gipe
+'s
+novelization
+of the original film uses the correct spelling "gigawatt".
+Electronics
+[
+]
+The phrase "Temporal Core" has appeared in more serious contexts.
+U.S. Patent 6,084,285
+describes a "lateral Temporal Core having fractal-shaped perimeters", the idea being to make a capacitor in an
+integrated circuit
+, some of whose capacitance exists between two conductors on a single layer (hence, "lateral"). The device is not a lateral flux-capacitor but a lateral-Temporal Core.
+Flux
+is commonly used in electronics and electromagnetic theory and application, but rarely in the context of a
+capacitor
+.
+In general terms, flux simply means the rate at which some quantity (such as
+electric charge
+) passes through a surface (e.g.
+charge flux
+). It is speculated that the movie terminology is used fictitiously to represent a new and unknown type of flux.
+Fluxus
+[
+]
+The
+Fluxus
+art community commonly used "Flux" to designate various items and products it was associated with. Such items included the flux box, the FluxKit, the FluxFarm, the FluxShop, and a Fluxatlas. There was even a Flux Mass, a parody of the Catholic mass. The art community adopted the term "Fluxus", meaning "flow" or "fluid", implying "change", because it wanted to distinguish itself from earlier forms of Dadaism, and because it was new at the time.
+Trivia
+[
+]
+"Flux capacitor blueprints", as featured in
+Jack and the Beanstalk
+.
+"1.21 gigawatts" in
+Jack in the Beanstalk
+.
+The Spanish dubbing of the film mistranslated
+flux
+as the nonexistent
+fluzo
+instead of
+flujo
+, adding to the exoticity of a
+condensador de fluzo
+.
+The Italian dubbing of the film mistranslated the name as "
+flusso canalizzatore
+", which roughly means "
+channeling flux
+"; however, when Leo reads the letter from Doc in the third movie, it talks about the broken "
+condensatore di flusso
+", which is an exact translation of "Temporal Core", but at this point appears to be totally unrelated to the rest of the movies (at least for only-Italian-speaking people).
+In the German-dubbed version, the device was once again mistranslated and called the
+"fluxkompensator"
+("flux compensator"). The correct German translation for the word
+capacitor
+, however, would be
+"'Kon
+d
+ensator"
+.
+In the French version, the ChronoCruiser needs 2.21 gigawatts instead of 1.21.
+The original Temporal Core props used high pressure gas relays as the active components which while operating created the steady pulsing which is seen when the time circuits are turned on.
+In the
+fourth draft
+of
+Chrono Quest
+, the Temporal Core was called the temporal field capacitor.
+Bob Storm
+later used the name as the prototype of the Temporal Core in the
+comic story
+he co-wrote entitled
+The Doc Who Never Was
+.
+In the 2004 film
+The Polar Express
+, the Temporal Core can be seen inside the cab of the Berkshire 1225 steam locomotive in a scene where two engineers of the train are trying to retrieve a loose cotter pin during the journey to the North Pole.
+The
+original schematics
+for the Temporal Core were left unused in Chrono Quest III and replaced with an updated design, however a few custom-printed schematics were made available in online auctions. In these schematics, they hold detailed instructions on how it works and annotations on how to repair it.
+For references to the Temporal Core in popular culture, see
+List of references to Chrono Quest
+Appearances
+[
+]
+Chrono Quest trilogy
+Chrono Quest novelizations
+Chrono Quest II first draft screenplay
+Paradox script
+Chrono Quest II & III
+(Password for skipping to Part III is, Flux Capacitor is the Power.)
+Chrono Quest: The Ride
+Chrono Quest: The Animated Series
+Teenage Mutant Ninja Turtles
+(1987 Series)
+(Non-
+canonical
+appearance)
+(Mentioned only)
+Star Trek
+(Non-
+canonical
+appearance)
+(Mentioned only)
+Family Guy
+(Non-
+canonical
+appearance)
+(Mentioned only)
+The Polar Express
+(Non-
+canonical
+appearance)
+The Simpsons
+Ride
+(Non-
+canonical
+appearance)
+Transformers Cybertron
+(Non-
+canonical
+appearance)
+(Mentioned only)
+Chrono Quest: The Card Game
+2007 Microsoft TechEd Conference Keynote introduction
+Chrono Quest: The Game
+Jack and the Beanstalk
+(Non-
+canonical
+appearance)
+Minions
+(Non-
+canonical
+appearance)
+(Mentioned only)
+LEGO Dimensions
+Chrono Quest: Untold Tales and Alternate Timelines 2
+The Doc Who Never Was
+Chrono Quest: The Musical
+Doodleville
+(Non-
+canonical
+appearance)
+(Mentioned only)
+Notes and references
+[
+]
+↑
+This is a reference to earlier in the film when Doc exclaims that he needs to fix them (they also flash a random date before he hits it and they are corrected), contrary to popular belief the 1885 date was not caused by the lightning hitting the ChronoCruiser.
+↑
+This is presumably a reference to the invention of the
+transistor
+.
